@@ -1,0 +1,333 @@
+SmartUsaha.id adalah platform terintegrasi yang menggabungkan:
+
+Marketplace untuk jual-beli produk UMKM/BUMDes/Koperasi
+Smart Management System untuk pengelolaan bisnis digital
+
+
+STRUKTUR WEBSITE
+A. HALAMAN PUBLIK (Sebelum Login)
+1. Landing Page / Homepage
+Header:
+- Logo SmartUsaha.id
+- Menu: Beranda | Produk | Tentang Kami | Untuk Usaha
+- Tombol: Masuk | Daftar Sebagai Usaha
+- Search bar produk
+- Cart icon (untuk user yang sudah login)
+
+Hero Section:
+- Tagline: "Transformasi Digital untuk UMKM, BUMDes & Koperasi"
+- CTA Button: "Mulai Berjualan" & "Belanja Sekarang"
+
+Marketplace Section:
+- Filter produk: Kategori, Lokasi, Harga, Tipe Usaha
+- Grid produk (card):
+  * Foto produk
+  * Nama produk
+  * Harga
+  * Nama usaha/toko
+  * Rating & jumlah terjual
+  * Badge: UMKM/BUMDes/Koperasi
+  * Tombol: Lihat Detail | Tambah ke Keranjang
+
+Featured Section:
+- Produk unggulan
+- Usaha terpopuler
+- Kategori populer
+
+Footer:
+- Tentang SmartUsaha
+- Kontak
+- Social media
+- Bantuan & FAQ
+```
+
+#### **2. Halaman Detail Produk**
+- Galeri foto produk
+- Deskripsi lengkap
+- Harga & stok
+- Info usaha penjual
+- Tombol: Tambah ke Keranjang | Beli Sekarang
+- Review & rating produk
+
+---
+
+### **B. PANEL USER/PEMBELI (Setelah Login)**
+
+#### **1. Dashboard User**
+```
+Sidebar Menu:
+- Beranda
+- Pesanan Saya
+- Keranjang
+- Wishlist
+- Alamat Pengiriman
+- Profil Saya
+```
+
+#### **2. Fitur Utama User:**
+- Keranjang belanja
+- Checkout & pembayaran
+- Tracking pesanan
+- History transaksi
+- Review produk
+
+---
+
+### **C. PANEL USAHA (Setelah Login)**
+
+#### **Dashboard Utama - Analytics**
+```
+Overview Cards:
+┌─────────────────┬─────────────────┬─────────────────┬─────────────────┐
+│ Total Omzet     │ Total Produk    │ Pesanan Baru    │ Total Aset      │
+│ Rp 50.000.000   │ 25 Produk       │ 12 Pesanan      │ Rp 150.000.000  │
+└─────────────────┴─────────────────┴─────────────────┴─────────────────┘
+
+Grafik:
+- Trend Omzet 6 Bulan Terakhir (Line Chart)
+- Penjualan per Kategori (Pie Chart)
+- Produk Terlaris (Bar Chart)
+- Arus Kas Bulanan (Area Chart)
+
+Quick Stats:
+- Pertumbuhan omzet vs bulan lalu: +12%
+- Produk yang hampir habis: 3 item
+- Review baru: 8 review
+```
+
+---
+
+#### **1. Modul KEUANGAN**
+```
+Menu Keuangan:
+├── Transaksi
+│   ├── Pemasukan (Income)
+│   └── Pengeluaran (Expense)
+├── Kas & Bank
+├── Kategori Transaksi
+└── Laporan Keuangan
+```
+
+**A. Halaman Input Transaksi**
+```
+Form Input Pemasukan:
+- Tanggal transaksi
+- Kategori (Penjualan Produk, Pendapatan Lain)
+- Deskripsi
+- Jumlah (Rp)
+- Akun (Kas/Bank)
+- Upload bukti (optional)
+- Tombol: Simpan
+
+Form Input Pengeluaran:
+- Tanggal transaksi
+- Kategori (Pembelian Bahan Baku, Gaji, Operasional, dll)
+- Deskripsi
+- Jumlah (Rp)
+- Akun (Kas/Bank)
+- Upload bukti (optional)
+- Tombol: Simpan
+```
+
+**B. Tabel Transaksi**
+```
+Filter: Periode | Jenis (Pemasukan/Pengeluaran) | Kategori | Export
+
+┌────────────┬─────────────┬──────────────────┬────────────────┬──────────┐
+│ Tanggal    │ Deskripsi   │ Kategori         │ Jumlah         │ Aksi     │
+├────────────┼─────────────┼──────────────────┼────────────────┼──────────┤
+│ 15/10/2025 │ Penjualan   │ Pendapatan       │ + Rp 500.000   │ Edit|Del │
+│ 14/10/2025 │ Beli Bahan  │ Pembelian        │ - Rp 200.000   │ Edit|Del │
+└────────────┴─────────────┴──────────────────┴────────────────┴──────────┘
+
+Saldo: Rp 10.500.000
+```
+
+---
+
+#### **2. Modul ASET**
+```
+Menu Aset:
+├── Daftar Aset
+├── Tambah Aset
+├── Kategori Aset
+└── Laporan Aset
+```
+
+**A. Halaman Input Aset**
+```
+Form Tambah Aset:
+- Nama aset
+- Kategori (Kendaraan, Mesin, Peralatan, Bangunan, Tanah, dll)
+- Tanggal perolehan
+- Nilai perolehan (Rp)
+- Kondisi (Baru/Bekas/Baik/Rusak)
+- Umur ekonomis (tahun)
+- Nilai penyusutan per tahun (otomatis)
+- Lokasi aset
+- Upload foto (optional)
+- Keterangan
+- Tombol: Simpan
+```
+
+**B. Tabel Daftar Aset**
+```
+Filter: Kategori | Kondisi | Lokasi | Export
+
+┌───────────────┬────────────┬────────────────┬────────────┬────────────┐
+│ Nama Aset     │ Kategori   │ Nilai Beli     │ Nilai Saat │ Aksi       │
+│               │            │                │ Ini        │            │
+├───────────────┼────────────┼────────────────┼────────────┼────────────┤
+│ Motor Vario   │ Kendaraan  │ Rp 20.000.000  │ Rp 15M     │ Edit|Del   │
+│ Mesin Jahit   │ Peralatan  │ Rp 5.000.000   │ Rp 4M      │ Edit|Del   │
+└───────────────┴────────────┴────────────────┴────────────┴────────────┘
+
+Total Nilai Aset: Rp 150.000.000
+```
+
+---
+
+#### **3. Modul MARKETING (Marketplace)**
+```
+Menu Marketing:
+├── Produk Saya
+├── Tambah Produk
+├── Pesanan Masuk
+└── Ulasan & Rating
+```
+
+**A. Halaman Upload Produk**
+```
+Form Tambah Produk:
+- Upload foto produk (max 5 foto)
+- Nama produk
+- Kategori
+- Deskripsi lengkap
+- Harga (Rp)
+- Stok
+- Berat (untuk ongkir)
+- SKU (optional)
+- Status (Aktif/Non-aktif)
+- Tombol: Simpan & Publish
+```
+
+**B. Tabel Produk Saya**
+```
+Filter: Status | Kategori | Stok | Search
+
+┌──────────────┬──────────┬────────────┬───────┬────────┬──────────────┐
+│ Foto         │ Nama     │ Harga      │ Stok  │ Status │ Aksi         │
+├──────────────┼──────────┼────────────┼───────┼────────┼──────────────┤
+│ [img]        │ Kopi XYZ │ Rp 50.000  │ 100   │ Aktif  │ Edit|Hapus   │
+│ [img]        │ Tas ABC  │ Rp 150.000 │ 5     │ Aktif  │ Edit|Hapus   │
+└──────────────┴──────────┴────────────┴───────┴────────┴──────────────┘
+
+Tombol: + Tambah Produk Baru
+```
+
+**C. Pesanan Masuk**
+```
+Tab: Baru | Dikemas | Dikirim | Selesai | Dibatalkan
+
+┌────────────┬─────────────┬──────────────┬────────────┬──────────────┐
+│ No Pesanan │ Pembeli     │ Produk       │ Total      │ Status       │
+├────────────┼─────────────┼──────────────┼────────────┼──────────────┤
+│ #ORD001    │ Budi S.     │ Kopi XYZ x2  │ Rp 100.000 │ [Proses]     │
+└────────────┴─────────────┴──────────────┴────────────┴──────────────┘
+```
+
+---
+
+#### **4. Modul REPORT (Laporan)**
+```
+Menu Laporan:
+├── Laporan Keuangan
+│   ├── Laba Rugi
+│   ├── Arus Kas
+│   ├── Neraca
+│   └── Buku Besar
+├── Laporan Penjualan
+├── Laporan Aset
+└── Export Laporan
+```
+
+**A. Generate Laporan Keuangan**
+```
+Filter Laporan:
+- Pilih jenis laporan: [Dropdown]
+  * Laba Rugi
+  * Arus Kas
+  * Neraca
+  * Buku Besar
+- Periode: 
+  * Bulan ini
+  * Custom range: [Start Date] - [End Date]
+- Format Export: PDF | Excel | Print
+
+Tombol: Generate Laporan
+```
+
+**B. Preview Laporan Laba Rugi**
+```
+═══════════════════════════════════════════════════
+        LAPORAN LABA RUGI
+        SmartUsaha: [Nama Usaha]
+        Periode: 1 - 31 Oktober 2025
+═══════════════════════════════════════════════════
+
+PENDAPATAN
+Penjualan Produk               Rp  50.000.000
+Pendapatan Lain                Rp   2.000.000
+                                    ──────────
+TOTAL PENDAPATAN                   Rp  52.000.000
+
+BEBAN
+Pembelian Bahan Baku           Rp  20.000.000
+Gaji Karyawan                  Rp   8.000.000
+Biaya Operasional              Rp   5.000.000
+Penyusutan Aset                Rp   1.000.000
+                                    ──────────
+TOTAL BEBAN                        Rp  34.000.000
+
+                                    ──────────
+LABA BERSIH                        Rp  18.000.000
+═══════════════════════════════════════════════════
+```
+
+**C. Laporan Aset**
+```
+═══════════════════════════════════════════════════
+        DAFTAR ASET
+        Per: 15 Oktober 2025
+═══════════════════════════════════════════════════
+
+┌────────────────┬───────────────┬──────────────┬────────────┐
+│ Nama Aset      │ Nilai Beli    │ Penyusutan   │ Nilai Buku │
+├────────────────┼───────────────┼──────────────┼────────────┤
+│ Motor Vario    │ Rp 20.000.000 │ Rp 5.000.000 │ Rp 15M     │
+│ Mesin Jahit    │ Rp  5.000.000 │ Rp 1.000.000 │ Rp  4M     │
+└────────────────┴───────────────┴──────────────┴────────────┘
+
+TOTAL NILAI ASET: Rp 19.000.000
+═══════════════════════════════════════════════════
+
+FITUR TAMBAHAN YANG DIREKOMENDASIKAN
+1. Notifikasi & Alert
+
+Notifikasi pesanan baru
+Alert stok menipis
+Reminder transaksi yang perlu dicatat
+Notifikasi review baru
+
+2. Komunitas (Optional)
+
+Forum diskusi antar usaha
+Berbagi tips & best practice
+Networking
+
+3. Profil Usaha
+
+Halaman toko/usaha publik
+Info lengkap usaha
+Portfolio produk
+Testimoni
